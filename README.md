@@ -2,7 +2,7 @@
 
 > **Capstone Portfolio Entry** · Built with Next.js 16 (App Router), TypeScript, Tailwind CSS, Zod, Google Gemini (`@google/genai`), Vitest, and `axe-core`.
 
-- **Live Application:** (https://ai-resume-analyzer-and-job-matcher-mu.vercel.app/)
+- **Live Application:** https://ai-resume-analyzer-and-job-matcher-mu.vercel.app/
 - **Repository:** [https://github.com/nitishfr05/AI-Resume-analyzer-and-job-matcher](https://github.com/nitishfr05/AI-Resume-analyzer-and-job-matcher)
 
 ---
